@@ -1,0 +1,5 @@
+{
+  "name": "German B2 Test Generator",
+  "description": "An application to generate practice exercises for the 'Deutsch-Test für den Beruf B2' exam using AI. Select a test section, provide a topic, and generate new, relevant content instantly.",
+  "requestFramePermissions": []
+}
